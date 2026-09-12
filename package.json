@@ -1,0 +1,10 @@
+{
+  "name": "tech-for-good-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test tests/*.test.mjs",
+    "serve": "python3 -m http.server 4173"
+  }
+}
