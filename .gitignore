@@ -2,3 +2,6 @@
 node_modules/
 dist/
 .playwright/
+
+# Local rollback snapshots; never publish these with the site.
+.site-backups/

@@ -36,9 +36,45 @@ test('allows only absolute destinations and leaves pending links inactive', () =
     if (project.url) {
       assert.match(project.url, /^https:\/\//);
     }
-    if (!project.url) {
-      assert.equal(project.ctaLabel, 'Coming soon');
+    for (const link of project.links ?? []) {
+      assert.match(link.url, /^https:\/\//);
     }
+    if (!project.url) {
+      assert.ok(project.links?.length || project.ctaLabel === 'Coming soon');
+    }
+  }
+});
+
+test('includes the supplied destination corrections and article additions', () => {
+  assert.equal(
+    projects.find((project) => project.id === 'careforstrays-abc-guide').url,
+    'https://chatgpt.com/g/g-682b1da940d88191b3169bff1b3b6eff-careforstrays-abc-rule-guide',
+  );
+  assert.equal(
+    projects.find((project) => project.id === 'dyslexia-practice-planner').url,
+    'https://chatgpt.com/g/g-68cfb7c060e08191be022baa476e4ae2-dyslexia-practice-planner',
+  );
+  assert.equal(
+    projects.find((project) => project.id === 'saarthi').url,
+    'https://chrisamansood.github.io/concepts/saarthi-live-mission/',
+  );
+  assert.equal(
+    projects.find((project) => project.id === 'gita-tutor').url,
+    'https://chatgpt.com/g/g-TMBlSRblS-krishna-ai-the-eternal-companion-and-gita-tutor',
+  );
+
+  const saveTokens = projects.find((project) => project.id === 'save-tokens-save-water');
+  assert.deepEqual(saveTokens.links.map((link) => link.url), [
+    'https://github.com/Chrisamansood/chris-ai-productivity/tree/main/skills/save-tokens-save-water',
+    'https://medium.com/@chrisamansood/how-to-save-ai-tokens-and-the-planet-91d0ab20faa3',
+  ]);
+  for (const id of [
+    'the-bss-is-becoming-an-operating-system-for-ai-agents',
+    'how-to-save-ai-tokens-and-the-planet',
+    'camara-api-is-dead-unless-genai-gives-it-a-new-life',
+    'rcr-wireless-6g-ai-agents',
+  ]) {
+    assert.ok(projects.find((project) => project.id === id), `missing ${id}`);
   }
 });
 

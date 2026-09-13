@@ -2,6 +2,7 @@ import {
   categories,
   categoryDescriptions,
   getProjectsByCategory,
+  getProjectKind,
   projects,
 } from './content.js';
 
@@ -11,6 +12,9 @@ export function selectProjects(category, items = projects) {
 }
 
 export function getProjectAction(project) {
+  if (project.links?.length) {
+    return { kind: 'links', links: project.links };
+  }
   if (!project.url) {
     return { kind: 'pending', label: project.ctaLabel };
   }
@@ -31,9 +35,15 @@ export function createProjectCard(project) {
 
   const meta = document.createElement('div');
   meta.className = 'card-meta';
+  const kind = document.createElement('span');
+  kind.className = 'card-type';
+  const marker = document.createElement('span');
+  marker.className = 'type-marker';
+  marker.setAttribute('aria-hidden', 'true');
+  kind.append(marker, getProjectKind(project));
   const status = document.createElement('strong');
   status.textContent = project.status;
-  meta.append(status, ` · ${project.platform}`);
+  meta.append(kind, ` · `, status);
 
   const title = document.createElement('h3');
   title.textContent = project.title;
@@ -54,7 +64,17 @@ export function createProjectCard(project) {
   bottom.append(metric);
 
   const action = getProjectAction(project);
-  if (action.kind === 'link') {
+  if (action.kind === 'links') {
+    for (const destination of action.links) {
+      const link = document.createElement('a');
+      link.className = 'card-link';
+      link.textContent = destination.label;
+      link.href = destination.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      bottom.append(link);
+    }
+  } else if (action.kind === 'link') {
     const link = document.createElement('a');
     link.className = 'card-link';
     link.textContent = action.label;

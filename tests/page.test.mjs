@@ -11,6 +11,8 @@ test('page contains accessible semantic regions and a readable project list', as
     '<header',
     '<nav',
     'id="hero-title"',
+    'id="about-title"',
+    'class="type-marker"',
     'aria-label="Credibility"',
     'id="category-filters"',
     'id="project-list"',
@@ -19,6 +21,27 @@ test('page contains accessible semantic regions and a readable project list', as
   ]) {
     assert.ok(html.includes(marker), `expected ${marker} in index.html`);
   }
+});
+
+test('page includes the corrected and newly linked destinations', async () => {
+  const html = await readFile(pagePath, 'utf8');
+  for (const href of [
+    'g-682b1da940d88191b3169bff1b3b6eff-careforstrays-abc-rule-guide',
+    'g-68cfb7c060e08191be022baa476e4ae2-dyslexia-practice-planner',
+    'concepts/saarthi-live-mission/',
+    'g-TMBlSRblS-krishna-ai-the-eternal-companion-and-gita-tutor',
+    'chris-ai-productivity/tree/main/skills/save-tokens-save-water',
+    'how-to-save-ai-tokens-and-the-planet-91d0ab20faa3',
+    'the-agentic-os-for-bss-09d50912f4b4',
+    'camara-api-is-dead-unless-genai-gives-it-a-new-life-fd9691ebc0bd',
+    'rcrwireless.com/20250725/6g/6g-ai-agents',
+  ]) {
+    assert.ok(html.includes(href), `expected ${href} in index.html`);
+  }
+  assert.ok(html.includes('Built with QRB, Hyderabad and Bridging Rainbow Foundation, Kolkata'));
+  assert.ok(html.includes('US 9,467,852'));
+  assert.ok(html.includes('US 9,936,082'));
+  assert.doesNotMatch(html, /linkedin\.com\/in\/chrissood(?!uk)/);
 });
 
 test('page metadata identifies the Tech for Good directory', async () => {

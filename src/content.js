@@ -74,7 +74,7 @@ export const projects = [
     platform: 'Voice GPT',
     metric: '330K views on X',
     ctaLabel: 'Open the planner',
-    url: 'https://chatgpt.com/g/g-6E5iWKD9z-dyslexia-learning-companion',
+    url: 'https://chatgpt.com/g/g-68cfb7c060e08191be022baa476e4ae2-dyslexia-practice-planner',
   },
   {
     id: 'careforstrays-abc-guide',
@@ -87,7 +87,8 @@ export const projects = [
     status: 'Live',
     platform: 'Custom GPT',
     metric: '150K views on X',
-    ctaLabel: 'Coming soon',
+    ctaLabel: 'Open the ABC guide',
+    url: 'https://chatgpt.com/g/g-682b1da940d88191b3169bff1b3b6eff-careforstrays-abc-rule-guide',
   },
   {
     id: 'community-animal-records',
@@ -99,7 +100,7 @@ export const projects = [
     description: 'A community record for identifying street animals, keeping care history together and helping local volunteers coordinate follow-up.',
     status: 'Prototype',
     platform: 'Web',
-    metric: '2 organisations building with the prototype',
+    metric: 'Built with QRB, Hyderabad and Bridging Rainbow Foundation, Kolkata',
     ctaLabel: 'Explore the prototype',
     url: 'https://chrisamansood.github.io/concepts/vaccsafe-community-animal-network/',
   },
@@ -126,9 +127,19 @@ export const projects = [
     subtitle: 'Use fewer tokens and reduce avoidable AI demand',
     description: 'Shows simple ways to remove repeated prompts and unnecessary context, alongside the energy and cooling resources behind AI use.',
     status: 'Open source',
-    platform: 'GitHub',
+    platform: 'GitHub + Medium',
     metric: '300+ downloads',
-    ctaLabel: 'Coming soon',
+    ctaLabel: 'View the skill',
+    links: [
+      {
+        label: 'View the skill',
+        url: 'https://github.com/Chrisamansood/chris-ai-productivity/tree/main/skills/save-tokens-save-water',
+      },
+      {
+        label: 'Read the article',
+        url: 'https://medium.com/@chrisamansood/how-to-save-ai-tokens-and-the-planet-91d0ab20faa3',
+      },
+    ],
   },
   {
     id: 'time-travel',
@@ -168,7 +179,8 @@ export const projects = [
     status: 'Open source',
     platform: 'GitHub',
     metric: '50K shares',
-    ctaLabel: 'Coming soon',
+    ctaLabel: 'View the pack',
+    url: 'https://github.com/Chrisamansood/chris-ai-productivity',
   },
   {
     id: 'saarthi',
@@ -181,7 +193,8 @@ export const projects = [
     status: 'Open source',
     platform: 'GitHub',
     metric: '800+ shares',
-    ctaLabel: 'Coming soon',
+    ctaLabel: 'Explore Saarthi',
+    url: 'https://chrisamansood.github.io/concepts/saarthi-live-mission/',
   },
   {
     id: 'we-are-securing-the-wrong-ai-layer',
@@ -226,8 +239,53 @@ export const projects = [
     url: 'https://chrisamansood.medium.com/how-bss-and-monetization-systems-must-change-for-6g-295a5f90052b',
   },
   {
-    id: 'top-ai-agents-for-a-telecom-organization',
+    id: 'the-bss-is-becoming-an-operating-system-for-ai-agents',
     order: 4,
+    category: 'Writing',
+    type: 'framework',
+    title: 'The BSS Is Becoming an Operating System for AI Agents',
+    subtitle: 'White paper · Published 20 July 2026',
+    description: 'A white paper on the next architecture of telecom monetisation, where BSS becomes the operating system for AI agents.',
+    status: 'Published',
+    platform: 'Article',
+    metric: '',
+    ctaLabel: 'Read the whitepaper',
+    url: 'https://chrisamansood.medium.com/the-agentic-os-for-bss-09d50912f4b4',
+    publishedDate: '2026-07-20',
+  },
+  {
+    id: 'how-to-save-ai-tokens-and-the-planet',
+    order: 5,
+    category: 'Writing',
+    type: 'thought-leadership',
+    title: 'How to Save AI Tokens — and the Planet',
+    subtitle: 'Medium · Published 24 May 2026',
+    description: 'Practical ways to reduce wasted AI context, token use and the resources behind avoidable demand.',
+    status: 'Published',
+    platform: 'Article',
+    metric: '',
+    ctaLabel: 'Read the article',
+    url: 'https://medium.com/@chrisamansood/how-to-save-ai-tokens-and-the-planet-91d0ab20faa3',
+    publishedDate: '2026-05-24',
+  },
+  {
+    id: 'camara-api-is-dead-unless-genai-gives-it-a-new-life',
+    order: 6,
+    category: 'Writing',
+    type: 'thought-leadership',
+    title: 'CAMARA API Is Dead Unless GenAI Gives It a New Life',
+    subtitle: 'Medium · Published 16 March 2025',
+    description: 'A case for using generative AI to make telecom API discovery, bundling and monetisation useful to developers.',
+    status: 'Published',
+    platform: 'Article',
+    metric: '',
+    ctaLabel: 'Read the article',
+    url: 'https://chrisamansood.medium.com/camara-api-is-dead-unless-genai-gives-it-a-new-life-fd9691ebc0bd',
+    publishedDate: '2025-03-16',
+  },
+  {
+    id: 'top-ai-agents-for-a-telecom-organization',
+    order: 7,
     category: 'Writing',
     type: 'framework',
     title: 'Top AI Agents for a Telecom Organization',
@@ -241,7 +299,7 @@ export const projects = [
   },
   {
     id: 'genai-terms-every-leader-needs-to-understand',
-    order: 5,
+    order: 8,
     category: 'Writing',
     type: 'framework',
     title: 'GenAI Terms Every Leader Needs to Understand',
@@ -255,7 +313,7 @@ export const projects = [
   },
   {
     id: 'the-last-humans-without-a-certificate',
-    order: 6,
+    order: 9,
     category: 'Writing',
     type: 'thought-leadership',
     title: 'The Last Humans Without a Certificate',
@@ -269,7 +327,7 @@ export const projects = [
   },
   {
     id: 'corporate-ai-slop-will-force-clients-to-pay-per-token',
-    order: 7,
+    order: 10,
     category: 'Writing',
     type: 'thought-leadership',
     title: 'Corporate AI Slop Will Force Clients to Pay Per Token, Not Per Man-Hour',
@@ -283,7 +341,7 @@ export const projects = [
   },
   {
     id: 'humans-are-just-biological-ai',
-    order: 8,
+    order: 11,
     category: 'Writing',
     type: 'thought-leadership',
     title: 'Humans Are Just Biological AI, and I Can Prove It',
@@ -297,7 +355,7 @@ export const projects = [
   },
   {
     id: 'rfp-really-futile-process',
-    order: 9,
+    order: 12,
     category: 'Writing',
     type: 'thought-leadership',
     title: 'RFP — Really Futile Process',
@@ -311,7 +369,7 @@ export const projects = [
   },
   {
     id: 'mcp-a-protocol-must-for-telecommunications',
-    order: 10,
+    order: 13,
     category: 'Writing',
     type: 'external-publication',
     title: 'MCP: A Protocol Must for Telecommunications',
@@ -325,8 +383,23 @@ export const projects = [
     publishedDate: '2025-11-13',
   },
   {
+    id: 'rcr-wireless-6g-ai-agents',
+    order: 14,
+    category: 'Writing',
+    type: 'external-publication',
+    title: '4G was for humans, 5G was for machines, 6G will be for AI agents',
+    subtitle: 'RCR Wireless · Published 25 July 2025',
+    description: 'An external publication on how AI agents will shape the commercial and operational requirements of 6G networks.',
+    status: 'Published',
+    platform: 'Article',
+    metric: '',
+    ctaLabel: 'Read the article',
+    url: 'https://www.rcrwireless.com/20250725/6g/6g-ai-agents',
+    publishedDate: '2025-07-25',
+  },
+  {
     id: 'agentic-ai-revolution-top-5-must-have-agents',
-    order: 11,
+    order: 15,
     category: 'Writing',
     type: 'external-publication',
     title: 'The Agentic AI Revolution: Top 5 Must-Have Agents for Telcos in 2025',
@@ -350,12 +423,26 @@ export const projects = [
     status: 'Live',
     platform: 'Custom GPT',
     metric: '10K+ shares',
-    ctaLabel: 'Coming soon',
+    ctaLabel: 'Open Gita Tutor',
+    url: 'https://chatgpt.com/g/g-TMBlSRblS-krishna-ai-the-eternal-companion-and-gita-tutor',
   },
 ];
 
 export function getAllProjects() {
   return projects;
+}
+
+export function getProjectKind(project) {
+  if (project.type === 'agent') {
+    return project.platform === 'Voice GPT' ? 'Voice GPT' : 'Custom GPT';
+  }
+  if (project.status === 'Prototype' || project.id === 'agent-safety-self-check') return 'Prototype';
+  if (project.id === 'saarthi') return 'Plugin';
+  if (project.category === 'Open Tools' || project.id === 'save-tokens-save-water') return 'Skill';
+  if (['framework', 'thought-leadership', 'external-publication'].includes(project.type)) {
+    return 'Article';
+  }
+  return 'Reference project';
 }
 
 export function getProjectsByCategory(category) {

@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { categories, projects } from '../src/content.js';
+import { categories, getProjectKind, projects } from '../src/content.js';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -22,6 +22,9 @@ function renderFilter(category, index) {
 }
 
 function renderLink(project) {
+  if (project.links?.length) {
+    return project.links.map((link) => `<a class="card-link" href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)}</a>`).join('');
+  }
   if (!project.url) return `<!-- deslop-ignore-next-line 23 -->\n<span class="pending">${escapeHtml(project.ctaLabel)}</span>`;
   return `<a class="card-link" href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(project.ctaLabel)}</a>`;
 }
@@ -32,7 +35,7 @@ function renderProject(project) {
     ? `<!-- deslop-ignore-next-line 23 -->\n<strong>${escapeHtml(project.status)}</strong>`
     : `<strong>${escapeHtml(project.status)}</strong>`;
   return `<article class="agent-card" data-category="${escapeHtml(project.category)}" data-project-id="${escapeHtml(project.id)}">
-  <div class="card-meta">${status} · ${escapeHtml(project.platform)}</div>
+  <div class="card-meta"><span class="card-type"><span class="type-marker" aria-hidden="true"></span>${escapeHtml(getProjectKind(project))}</span> · ${status}</div>
   <h3>${escapeHtml(project.title)}</h3>
   <p class="subtitle">${escapeHtml(project.subtitle)}</p>
   <p class="description">${escapeHtml(project.description)}</p>
