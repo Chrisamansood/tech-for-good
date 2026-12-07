@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 import { categories, getProjectsByCategory, projects } from '../src/content.js';
 import { getPresentation, renderPreview } from '../src/presentation.js';
@@ -46,7 +47,15 @@ function renderProject(project) {
 }
 
 const template = await readFile(resolve(root, 'src/template.html'), 'utf8');
+const assetSources = await Promise.all(
+  ['styles.css', 'src/app.js', 'src/content.js', 'src/presentation.js']
+    .map((path) => readFile(resolve(root, path))),
+);
+const assetHash = createHash('sha256');
+for (const source of assetSources) assetHash.update(source);
+const buildVersion = assetHash.digest('hex').slice(0, 12);
 const html = template
+  .replaceAll('__BUILD_VERSION__', buildVersion)
   .replace('__COUNT__', projects.length)
   .replace('__FILTERS__', categories.map(renderFilter).join('\n'))
   .replace('__PROJECTS__', projects.map(renderProject).join('\n'));

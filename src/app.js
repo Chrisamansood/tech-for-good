@@ -1,10 +1,12 @@
-import {
+// Carry the page's build version to dependencies as well as the entry script.
+const assetVersion = new URL(import.meta.url).search;
+const {
   categories,
   categoryDescriptions,
   getProjectsByCategory,
   projects,
-} from './content.js';
-import { getPresentation, initialisePreviewFallbacks, renderPreview } from './presentation.js';
+} = await import(`./content.js${assetVersion}`);
+const { getPresentation, initialisePreviewFallbacks, renderPreview } = await import(`./presentation.js${assetVersion}`);
 
 export function selectProjects(category, items = projects) {
   if (category === 'All') return items;

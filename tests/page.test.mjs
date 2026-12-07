@@ -4,6 +4,15 @@ import { readFile } from 'node:fs/promises';
 
 const pagePath = new URL('../index.html', import.meta.url);
 
+test('styles and application share a build version to refresh cached deployments', async () => {
+  const html = await readFile(pagePath, 'utf8');
+  const styleVersion = html.match(/styles\.css\?v=([a-f0-9]{12})/);
+  const appVersion = html.match(/src\/app\.js\?v=([a-f0-9]{12})/);
+  assert.ok(styleVersion, 'stylesheet must have a build version');
+  assert.ok(appVersion, 'application must have a build version');
+  assert.equal(styleVersion[1], appVersion[1]);
+});
+
 test('page contains accessible semantic regions and a readable project list', async () => {
   const html = await readFile(pagePath, 'utf8');
   for (const marker of [
