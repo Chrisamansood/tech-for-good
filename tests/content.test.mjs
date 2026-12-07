@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { getProjectAction } from '../src/app.js';
 
 import {
   categories,
@@ -14,6 +15,7 @@ test('publishes the approved category order', () => {
     'Civic Help',
     'Learning & Accessibility',
     'Animals',
+    'Telecom AI',
     'Responsible AI',
     'Open Tools',
     'Writing',
@@ -40,7 +42,9 @@ test('allows only absolute destinations and leaves pending links inactive', () =
       assert.match(link.url, /^https:\/\//);
     }
     if (!project.url) {
-      assert.ok(project.links?.length || project.ctaLabel === 'Coming soon');
+      if (!project.links?.length) {
+        assert.deepEqual(getProjectAction(project), { kind: 'pending', label: project.ctaLabel });
+      }
     }
   }
 });

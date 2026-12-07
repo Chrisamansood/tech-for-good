@@ -2,13 +2,13 @@ import {
   categories,
   categoryDescriptions,
   getProjectsByCategory,
-  getProjectKind,
   projects,
 } from './content.js';
+import { getPresentation, initialisePreviewFallbacks, renderPreview } from './presentation.js';
 
 export function selectProjects(category, items = projects) {
   if (category === 'All') return items;
-  return items.filter((project) => project.category === category);
+  return getProjectsByCategory(category, items);
 }
 
 export function getProjectAction(project) {
@@ -32,6 +32,8 @@ export function createProjectCard(project) {
   card.className = 'agent-card';
   card.dataset.category = project.category;
   card.dataset.projectId = project.id;
+  card.dataset.resource = getPresentation(project).resource;
+  card.insertAdjacentHTML('afterbegin', renderPreview(project));
 
   const meta = document.createElement('div');
   meta.className = 'card-meta';
@@ -40,7 +42,7 @@ export function createProjectCard(project) {
   const marker = document.createElement('span');
   marker.className = 'type-marker';
   marker.setAttribute('aria-hidden', 'true');
-  kind.append(marker, getProjectKind(project));
+  kind.append(marker, getPresentation(project).label);
   const status = document.createElement('strong');
   status.textContent = project.status;
   meta.append(kind, ` · `, status);
@@ -95,6 +97,7 @@ export function createProjectCard(project) {
 
 export function renderProjects(items, mount) {
   mount.replaceChildren(...items.map(createProjectCard));
+  initialisePreviewFallbacks(mount);
 }
 
 function renderFilters(filterMount, onSelect) {
@@ -105,7 +108,11 @@ function renderFilters(filterMount, onSelect) {
     button.type = 'button';
     button.dataset.category = category;
     button.setAttribute('aria-pressed', index === 0 ? 'true' : 'false');
-    button.textContent = category;
+    button.append(category);
+    const count = document.createElement('span');
+    count.className = 'filter-count';
+    count.textContent = selectProjects(category).length;
+    button.append(count);
     button.addEventListener('click', () => onSelect(category));
     filterMount.append(button);
   }
@@ -116,6 +123,7 @@ function initialise() {
   const filterMount = document.getElementById('category-filters');
   const description = document.getElementById('category-description');
   const status = document.getElementById('filter-status');
+  const count = document.getElementById('directory-count');
   if (!list || !filterMount) return;
 
   function filterProjects(category) {
@@ -128,15 +136,21 @@ function initialise() {
     }
     if (description) {
       description.textContent = category === 'All'
-        ? 'Tools and writing with a clear purpose: practical access, learning support, animal welfare and responsible AI.'
+        ? 'Tools, frameworks and writing for practical access, animal welfare, responsible AI and telecom systems built for AI agents.'
         : categoryDescriptions[category];
     }
     if (status) {
       status.textContent = `${selected.length} ${selected.length === 1 ? 'item' : 'items'} shown in ${category}.`;
     }
+    if (count) count.textContent = `${selected.length} ${selected.length === 1 ? 'resource' : 'resources'}`;
   }
 
   renderFilters(filterMount, filterProjects);
+  for (const route of document.querySelectorAll('[data-featured-category]')) {
+    route.addEventListener('click', () => {
+      filterProjects(route.dataset.featuredCategory);
+    });
+  }
   filterProjects('All');
 }
 

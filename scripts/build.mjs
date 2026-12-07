@@ -2,7 +2,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { categories, getProjectKind, projects } from '../src/content.js';
+import { categories, getProjectsByCategory, projects } from '../src/content.js';
+import { getPresentation, renderPreview } from '../src/presentation.js';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -18,7 +19,7 @@ function escapeHtml(value = '') {
 function renderFilter(category, index) {
   const pressed = index === 0 ? 'true' : 'false';
   const active = index === 0 ? ' active' : '';
-  return `<button class="filter${active}" type="button" data-category="${escapeHtml(category)}" aria-pressed="${pressed}">${escapeHtml(category)}</button>`;
+  return `<button class="filter${active}" type="button" data-category="${escapeHtml(category)}" aria-pressed="${pressed}">${escapeHtml(category)}<span class="filter-count">${getProjectsByCategory(category).length}</span></button>`;
 }
 
 function renderLink(project) {
@@ -34,8 +35,9 @@ function renderProject(project) {
   const status = project.status === 'Coming soon'
     ? `<!-- deslop-ignore-next-line 23 -->\n<strong>${escapeHtml(project.status)}</strong>`
     : `<strong>${escapeHtml(project.status)}</strong>`;
-  return `<article class="agent-card" data-category="${escapeHtml(project.category)}" data-project-id="${escapeHtml(project.id)}">
-  <div class="card-meta"><span class="card-type"><span class="type-marker" aria-hidden="true"></span>${escapeHtml(getProjectKind(project))}</span> · ${status}</div>
+  return `<article class="agent-card" data-category="${escapeHtml(project.category)}" data-project-id="${escapeHtml(project.id)}" data-resource="${getPresentation(project).resource}">
+  ${renderPreview(project)}
+  <div class="card-meta"><span class="card-type"><span class="type-marker" aria-hidden="true"></span>${escapeHtml(getPresentation(project).label)}</span> · ${status}</div>
   <h3>${escapeHtml(project.title)}</h3>
   <p class="subtitle">${escapeHtml(project.subtitle)}</p>
   <p class="description">${escapeHtml(project.description)}</p>
@@ -45,6 +47,7 @@ function renderProject(project) {
 
 const template = await readFile(resolve(root, 'src/template.html'), 'utf8');
 const html = template
+  .replace('__COUNT__', projects.length)
   .replace('__FILTERS__', categories.map(renderFilter).join('\n'))
   .replace('__PROJECTS__', projects.map(renderProject).join('\n'));
 

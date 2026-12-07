@@ -3,6 +3,7 @@ export const categories = [
   'Civic Help',
   'Learning & Accessibility',
   'Animals',
+  'Telecom AI',
   'Responsible AI',
   'Open Tools',
   'Writing',
@@ -13,6 +14,7 @@ export const categoryDescriptions = {
   'Civic Help': 'AI guides that help people understand legal and civic processes, find the right authority and prepare clear next steps.',
   'Learning & Accessibility': 'Practical support for people who learn differently, and for parents and teachers working with children with special needs.',
   Animals: 'Simple tools for people caring for street and community animals.',
+  'Telecom AI': 'Personal frameworks, reference projects and published writing on telecom systems built for AI agents.',
   'Responsible AI': 'Reference projects and practical habits for using AI with clearer controls and lower waste.',
   'Open Tools': 'Open skills and reference projects that other people can inspect, use and adapt.',
   Writing: 'Writing on agentic AI, telecom, responsible technology and the changing relationship between people and machines.',
@@ -108,6 +110,7 @@ export const projects = [
     id: 'atlas',
     order: 1,
     category: 'Responsible AI',
+    additionalCategories: ['Telecom AI'],
     type: 'project',
     title: 'ATLAS',
     subtitle: 'A trust boundary before AI agents act',
@@ -117,6 +120,20 @@ export const projects = [
     metric: 'In active development',
     ctaLabel: 'View ATLAS',
     url: 'https://github.com/Chrisamansood/ATLAS',
+  },
+  {
+    id: 'proving-ground',
+    order: 2,
+    category: 'Telecom AI',
+    additionalCategories: ['Responsible AI'],
+    type: 'project',
+    title: 'The Proving Ground',
+    subtitle: 'Rehearse agent changes against a telco twin',
+    description: 'A personal, vendor-neutral concept for testing how proposed agent changes could affect telecom outcomes before production, with evidence and human approval in the path. It is a concept, not a deployed product or roadmap.',
+    status: 'Concept',
+    platform: 'Personal framework',
+    metric: '',
+    ctaLabel: 'No public demo yet',
   },
   {
     id: 'save-tokens-save-water',
@@ -200,6 +217,7 @@ export const projects = [
     id: 'we-are-securing-the-wrong-ai-layer',
     order: 1,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'framework',
     title: 'We Are Securing the Wrong AI Layer',
     subtitle: 'ATLAS and the semantic trust boundary',
@@ -214,6 +232,7 @@ export const projects = [
     id: 'agentic-ai-blueprint-architecture-for-telcos',
     order: 2,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'framework',
     title: 'Agentic AI — Blueprint Architecture for Telcos',
     subtitle: 'A controlled operating model for telco agents',
@@ -228,6 +247,7 @@ export const projects = [
     id: 'how-bss-and-monetization-systems-must-change-for-6g',
     order: 3,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'framework',
     title: 'How BSS and Monetization Systems Must Change for 6G',
     subtitle: 'BSS for networks where AI agents transact',
@@ -242,6 +262,7 @@ export const projects = [
     id: 'the-bss-is-becoming-an-operating-system-for-ai-agents',
     order: 4,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'framework',
     title: 'The BSS Is Becoming an Operating System for AI Agents',
     subtitle: 'White paper · Published 20 July 2026',
@@ -272,6 +293,7 @@ export const projects = [
     id: 'camara-api-is-dead-unless-genai-gives-it-a-new-life',
     order: 6,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'thought-leadership',
     title: 'CAMARA API Is Dead Unless GenAI Gives It a New Life',
     subtitle: 'Medium · Published 16 March 2025',
@@ -287,6 +309,7 @@ export const projects = [
     id: 'top-ai-agents-for-a-telecom-organization',
     order: 7,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'framework',
     title: 'Top AI Agents for a Telecom Organization',
     subtitle: 'A 2024 map of practical telco agents',
@@ -371,6 +394,7 @@ export const projects = [
     id: 'mcp-a-protocol-must-for-telecommunications',
     order: 13,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'external-publication',
     title: 'MCP: A Protocol Must for Telecommunications',
     subtitle: 'TM Forum Inform · Published 13 November 2025',
@@ -386,6 +410,7 @@ export const projects = [
     id: 'rcr-wireless-6g-ai-agents',
     order: 14,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'external-publication',
     title: '4G was for humans, 5G was for machines, 6G will be for AI agents',
     subtitle: 'RCR Wireless · Published 25 July 2025',
@@ -401,6 +426,7 @@ export const projects = [
     id: 'agentic-ai-revolution-top-5-must-have-agents',
     order: 15,
     category: 'Writing',
+    additionalCategories: ['Telecom AI'],
     type: 'external-publication',
     title: 'The Agentic AI Revolution: Top 5 Must-Have Agents for Telcos in 2025',
     subtitle: 'CIOInfluence · Published 9 April 2025',
@@ -445,7 +471,11 @@ export function getProjectKind(project) {
   return 'Reference project';
 }
 
-export function getProjectsByCategory(category) {
-  if (category === 'All') return getAllProjects();
-  return projects.filter((project) => project.category === category);
+export function getProjectsByCategory(category, items = projects) {
+  if (category === 'All') return items;
+  return items
+    .filter((project) => (
+      project.category === category || project.additionalCategories?.includes(category)
+    ))
+    .sort((a, b) => a.order - b.order);
 }
