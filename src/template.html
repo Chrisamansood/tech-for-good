@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tech for Good | Chrisaman Sood</title>
-  <meta name="description" content="Free AI agents, open-source tools, independent telecom AI frameworks and writing by Chrisaman Sood.">
+  <meta name="description" content="I build free AI agents for people, communities and causes. Explore my projects, open-source tools, AI videos and writing.">
   <link rel="canonical" href="https://chrisamansood.com/">
   <meta property="og:title" content="Tech for Good | Chrisaman Sood">
-  <meta property="og:description" content="Free AI agents for people, communities and causes, plus independent telecom AI frameworks and writing.">
+  <meta property="og:description" content="I build free AI agents for people, communities and causes. Projects, AI videos and ideas by Chrisaman Sood.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chrisamansood.com/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111214'/%3E%3C/svg%3E">
@@ -17,89 +17,97 @@
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="topbar page-width">
     <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">c.</span> Chrisaman Sood</a>
-    <a href="https://www.linkedin.com/in/chrisamansood/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">My work</a><a href="#videos">Videos</a><a href="#writing">Writing</a><a href="#about">About me</a>
+    </nav>
+    <a class="nav-connect" href="https://www.linkedin.com/in/chrisamansood/" target="_blank" rel="noopener noreferrer">Let’s connect ↗</a>
   </header>
 
   <main id="main-content" class="page-width">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-intro">
-      <p class="site-label"><span class="availability-dot" aria-hidden="true"></span> Tech for Good</p>
-      <h1 id="hero-title">Free AI agents</h1>
-      <p class="hero-continuation">for people, communities and causes.</p>
+    <section class="portfolio-hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="site-label">Hi, I’m Chris. <span>Welcome to my corner of the internet.</span></p>
+        <h1 id="hero-title">I build <span>free AI agents</span></h1>
+        <p class="hero-continuation">for people, communities<br class="desktop-break"> and causes.</p>
+        <p class="hero-description">Practical tools, open-source experiments and ideas for a future where humans and AI work together.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button" href="#videos">Watch my AI videos <span aria-hidden="true">▶</span></a>
+        </div>
       </div>
-      <div class="hero-aside">
-      <p class="hero-description">Independent AI agents, open tools and ideas. Built to be useful. Shared for everyone.</p>
-      <div class="actions">
-        <a class="button primary" href="#directory">Browse the work</a>
-        <a class="button" href="https://www.linkedin.com/in/chrisamansood/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
-      </div>
-      </div>
+      <figure class="portrait">
+        <img src="./assets/chrisaman-sood.jpg" width="1280" height="1254" alt="Black-and-white portrait of Chrisaman Sood" fetchpriority="high">
+        <figcaption>Chrisaman Sood <span>Builder. Writer. Curious human.</span></figcaption>
+      </figure>
     </section>
 
-    <section id="directory" class="directory" aria-labelledby="directory-title">
-      <div class="directory-heading">
-        <div class="directory-title-row"><h2 id="directory-title">Browse the work</h2><span id="directory-count" class="directory-count">__COUNT__ resources</span></div>
-        <p id="category-description">Tools, frameworks and writing for practical access, animal welfare, responsible AI and telecom systems built for AI agents.</p>
+    <section id="work" class="portfolio-section" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Things I’ve built</h2>
+        <p>For people who need a hand, communities that care, and builders figuring out what comes next.</p>
       </div>
-      <div class="resource-legend" aria-label="Resource types">
-        <span data-resource="agent"><i aria-hidden="true"></i>AI agents</span>
-        <span data-resource="skill"><i aria-hidden="true"></i>Skills</span>
-        <span data-resource="plugin"><i aria-hidden="true"></i>Plugins</span>
-        <span data-resource="project"><i aria-hidden="true"></i>Projects &amp; frameworks</span>
-        <span data-resource="writing"><i aria-hidden="true"></i>Writing</span>
-      </div>
-      <nav id="category-filters" class="filters" aria-label="Project categories">__FILTERS__</nav>
-      <p id="filter-status" class="sr-only" aria-live="polite"></p>
-      <div id="project-list" class="agent-grid">__PROJECTS__</div>
-      <p class="footnote">Reach figures describe public posts, not product usage. Concepts and prototypes are labeled on each card.</p>
-      <noscript><p class="noscript-note">JavaScript is disabled. The full directory is shown above; category filtering needs JavaScript.</p></noscript>
+      <nav id="featured-filters" class="filters portfolio-filters" aria-label="Filter selected projects">__FEATURED_FILTERS__</nav>
+      <p id="selection-status" class="sr-only" aria-live="polite">__FEATURED_COUNT__ selected projects</p>
+      <div id="selected-work" class="agent-grid">__FEATURED_PROJECTS__</div>
+      <p class="section-footnote">A mix of usable tools and prototypes. Each card tells you which. Reach figures refer to public posts, not product users.</p>
+
+      <details id="all-work" class="full-directory">
+        <summary>Explore the full collection <span>__COUNT__ resources</span><span class="directory-toggle" aria-hidden="true">＋</span></summary>
+        <section id="directory" class="directory" aria-labelledby="directory-title">
+          <div class="directory-heading">
+            <div class="directory-title-row"><h2 id="directory-title">Browse the work</h2><span id="directory-count" class="directory-count">__COUNT__ resources</span></div>
+            <p id="category-description">Tools, frameworks and writing for practical access, animal welfare, responsible AI and telecom systems built for AI agents.</p>
+          </div>
+          <div class="resource-legend" aria-label="Resource types">
+            <span data-resource="agent"><i aria-hidden="true"></i>AI agents</span>
+            <span data-resource="skill"><i aria-hidden="true"></i>Skills</span>
+            <span data-resource="plugin"><i aria-hidden="true"></i>Plugins</span>
+            <span data-resource="project"><i aria-hidden="true"></i>Projects &amp; frameworks</span>
+            <span data-resource="writing"><i aria-hidden="true"></i>Writing</span>
+          </div>
+          <nav id="category-filters" class="filters" aria-label="Project categories">__FILTERS__</nav>
+          <p id="filter-status" class="sr-only" aria-live="polite"></p>
+          <div id="project-list" class="agent-grid">__PROJECTS__</div>
+          <p class="footnote">Reach figures describe public posts, not product usage. Concepts and prototypes are labeled on each card.</p>
+          <noscript><p class="noscript-note">Category filtering needs JavaScript. All resources are available in this collection.</p></noscript>
+        </section>
+      </details>
+    </section>
+
+    <section id="videos" class="portfolio-section" aria-labelledby="videos-title">
+      <div class="section-heading"><h2 id="videos-title">AI, explained in my own words</h2><p>Ideas, conversations and things I’ve tried. Sometimes in under two minutes.</p></div>
+      <div class="agent-grid">__VIDEOS__</div>
+      <div class="section-end"><a class="text-link" href="https://www.youtube.com/playlist?list=PLY8xsxvvcwbk" target="_blank" rel="noopener noreferrer">Learn AI in 2 Minutes: the playlist ↗</a></div>
+    </section>
+
+    <section id="writing" class="portfolio-section" aria-labelledby="writing-title">
+      <div class="section-heading"><h2 id="writing-title">What I’m thinking about</h2><p>How we build AI, how we govern it, and where humans fit into the picture.</p></div>
+      <div class="agent-grid">__WRITING__</div>
+      <div class="section-end"><a class="text-link" href="https://chrisamansood.medium.com/" target="_blank" rel="noopener noreferrer">More of my writing on Medium ↗</a></div>
     </section>
 
     <section class="credibility" aria-label="Credibility">
-      <span>25 years in IT and deep technology</span>
-      <span>2 US patents granted</span>
-      <span>2 Indian patent applications published</span>
-      <span>Building AI for all</span>
+      <span>25 years in IT and deep technology</span><span>2 US patents granted</span><span>2 Indian patent applications published</span><span>Building AI for all</span>
     </section>
 
-    <section id="about" class="about" aria-labelledby="about-title">
+    <section id="about" class="about-portfolio" aria-labelledby="about-title">
       <div>
-        <p class="site-label">About</p>
-        <h2 id="about-title">Practical AI, built in public.</h2>
-        <p>Chrisaman Sood builds AI agents and open tools for people and communities, alongside independent frameworks and writing on AI and telecom.</p>
+        <h2 id="about-title">A little about me</h2>
+        <p>I’ve spent 25 years building telecom systems. These days, I’m exploring what AI agents change, and building practical tools along the way.</p>
+        <p>Some of that work is technical. Some starts with a simpler question: can this help someone?</p>
+        <p class="patent-links">Granted US patents: <a href="https://patents.google.com/patent/US9467852B2/en" target="_blank" rel="noopener noreferrer">US 9,467,852</a> · <a href="https://patents.google.com/patent/US9936082B2/en" target="_blank" rel="noopener noreferrer">US 9,936,082</a></p>
       </div>
-      <div class="about-details">
-        <p><strong>Granted US patents</strong><br><a href="https://patents.google.com/patent/US9467852B2/en" target="_blank" rel="noopener noreferrer">US 9,467,852</a> · <a href="https://patents.google.com/patent/US9936082B2/en" target="_blank" rel="noopener noreferrer">US 9,936,082</a></p>
-        <p><strong>VaccSafe prototype partners</strong><br>QRB, Hyderabad · Bridging Rainbow Foundation, Kolkata</p>
+      <div class="contact">
+        <h3>Have a problem AI could help with?</h3>
+        <p>Especially one that matters to a community or a cause. I’d like to hear about it.</p>
+        <a class="text-link" href="https://www.linkedin.com/in/chrisamansood/" target="_blank" rel="noopener noreferrer">Let’s talk on LinkedIn ↗</a>
       </div>
     </section>
-
-    <nav class="featured-work" aria-label="Featured work">
-      <a class="featured-route" href="#directory" data-featured-category="Civic Help">
-        <span class="featured-kicker">01 · People</span>
-        <strong>Civic help</strong>
-        <span>Plain-language routes through legal and local civic processes.</span>
-        <span class="featured-action">Browse Civic Help <span aria-hidden="true">↗</span></span>
-      </a>
-      <a class="featured-route" href="#directory" data-featured-category="Open Tools">
-        <span class="featured-kicker">02 · Practice</span>
-        <strong>Open tools</strong>
-        <span>Skills and reference projects people can inspect and adapt.</span>
-        <span class="featured-action">Browse Open Tools <span aria-hidden="true">↗</span></span>
-      </a>
-      <a class="featured-route" href="#directory" data-featured-category="Telecom AI">
-        <span class="featured-kicker">03 · Systems</span>
-        <strong>Telecom AI</strong>
-        <span>Ideas and published work on telecom systems built for AI agents.</span>
-        <span class="featured-action">Browse Telecom AI <span aria-hidden="true">↗</span></span>
-      </a>
-    </nav>
-
   </main>
 
   <footer class="footer page-width">
-    <p>Chrisaman Sood · Independent AI projects, open tools and writing</p>
-    <span><a href="https://chrisamansood.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a> · <a href="https://github.com/Chrisamansood" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/chrisamansood/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+    <p>Chrisaman Sood · Tech for Good</p>
+    <span><a href="https://github.com/Chrisamansood" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://chrisamansood.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a> · <a href="https://www.youtube.com/@chrisaman1" target="_blank" rel="noopener noreferrer">YouTube</a></span>
   </footer>
   <script type="module" src="./src/app.js?v=__BUILD_VERSION__"></script>
 </body>

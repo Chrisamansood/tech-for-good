@@ -16,6 +16,8 @@ The page is generated from `src/content.js` by `scripts/build.mjs`. The generate
 
 Card types, color roles and preview covers are defined in `src/presentation.js`, shared by the build and browser renderers. Real project captures are stored in `assets/previews/`; that directory's README records their sources. The directory appears before the longer biography and credentials. Cards use three columns on desktop, two on tablet and one on mobile.
 
+The portfolio homepage adds Chris's portrait, six featured projects, three YouTube videos, and three articles. Homepage selections and video metadata live in `src/portfolio.js`; project and article selections reference the same records in `src/content.js` as the full directory. The expandable collection keeps all resources and category filters available. Project, video and article cards retain wide 16:9 banners.
+
 ## Content boundaries
 
 - Pending or unverified destinations remain non-clickable.

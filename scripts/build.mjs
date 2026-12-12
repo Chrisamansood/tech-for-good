@@ -5,6 +5,7 @@ import { createHash } from 'node:crypto';
 
 import { categories, getProjectsByCategory, projects } from '../src/content.js';
 import { getPresentation, renderPreview } from '../src/presentation.js';
+import { featuredProjectIds, featuredWritingIds, featuredCategories, resolveSelection, videos } from '../src/portfolio.js';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -46,9 +47,23 @@ function renderProject(project) {
 </article>`;
 }
 
+function renderVideo(video) {
+  const title = escapeHtml(video.title);
+  const url = `https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}`;
+  return `<article class="agent-card video-card" data-resource="video">
+  <a class="card-preview video-preview has-image" href="${url}" target="_blank" rel="noopener noreferrer" aria-label="Watch ${title} on YouTube">
+    <div class="preview-cover" aria-hidden="true"><span class="preview-label">Video</span><p class="preview-heading">${title}</p><span class="preview-footer">Watch on YouTube</span></div>
+    <img class="preview-image" src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/hqdefault.jpg" alt="YouTube thumbnail for ${title}" width="480" height="360" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
+  </a>
+  <div class="card-meta"><span class="card-type">Video</span> · <strong>${escapeHtml(video.duration)}</strong></div>
+  <h3>${title}</h3><p class="subtitle">${escapeHtml(video.subtitle)}</p><p class="description">${escapeHtml(video.description)}</p>
+  <div class="card-bottom"><a class="card-link" href="${url}" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
+</article>`;
+}
+
 const template = await readFile(resolve(root, 'src/template.html'), 'utf8');
 const assetSources = await Promise.all(
-  ['styles.css', 'src/app.js', 'src/content.js', 'src/presentation.js']
+  ['styles.css', 'src/app.js', 'src/content.js', 'src/presentation.js', 'src/portfolio.js', 'src/template.html']
     .map((path) => readFile(resolve(root, path))),
 );
 const assetHash = createHash('sha256');
@@ -56,7 +71,12 @@ for (const source of assetSources) assetHash.update(source);
 const buildVersion = assetHash.digest('hex').slice(0, 12);
 const html = template
   .replaceAll('__BUILD_VERSION__', buildVersion)
-  .replace('__COUNT__', projects.length)
+  .replaceAll('__COUNT__', projects.length)
+  .replace('__FEATURED_COUNT__', featuredProjectIds.length)
+  .replace('__FEATURED_FILTERS__', featuredCategories.map((category, index) => `<button type="button" class="filter${index === 0 ? ' active' : ''}" data-featured-filter="${escapeHtml(category)}" aria-pressed="${index === 0}">${escapeHtml(category)}</button>`).join('\n'))
+  .replace('__FEATURED_PROJECTS__', resolveSelection(featuredProjectIds, projects).map(renderProject).join('\n'))
+  .replace('__WRITING__', resolveSelection(featuredWritingIds, projects).map(renderProject).join('\n'))
+  .replace('__VIDEOS__', videos.map(renderVideo).join('\n'))
   .replace('__FILTERS__', categories.map(renderFilter).join('\n'))
   .replace('__PROJECTS__', projects.map(renderProject).join('\n'));
 

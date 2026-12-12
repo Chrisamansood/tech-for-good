@@ -7,6 +7,7 @@ const {
   projects,
 } = await import(`./content.js${assetVersion}`);
 const { getPresentation, initialisePreviewFallbacks, renderPreview } = await import(`./presentation.js${assetVersion}`);
+const { featuredProjectIds, resolveSelection } = await import(`./portfolio.js${assetVersion}`);
 
 export function selectProjects(category, items = projects) {
   if (category === 'All') return items;
@@ -128,6 +129,27 @@ function initialise() {
   const count = document.getElementById('directory-count');
   if (!list || !filterMount) return;
 
+  const featuredList = document.getElementById('selected-work');
+  const featuredItems = resolveSelection(featuredProjectIds, projects);
+  const featuredButtons = document.querySelectorAll('[data-featured-filter]');
+  for (const button of featuredButtons) {
+    button.addEventListener('click', () => {
+      const selected = selectProjects(button.dataset.featuredFilter, featuredItems);
+      renderProjects(selected, featuredList);
+      for (const other of featuredButtons) {
+        other.classList.toggle('active', other === button);
+        other.setAttribute('aria-pressed', String(other === button));
+      }
+      document.getElementById('selection-status').textContent = `${selected.length} selected ${selected.length === 1 ? 'project' : 'projects'}`;
+    });
+  }
+
+  function revealDirectory() {
+    if (window.location.hash === '#directory') document.getElementById('all-work').open = true;
+  }
+  window.addEventListener('hashchange', revealDirectory);
+  revealDirectory();
+
   function filterProjects(category) {
     const selected = selectProjects(category);
     renderProjects(selected, list);
@@ -154,6 +176,7 @@ function initialise() {
     });
   }
   filterProjects('All');
+  initialisePreviewFallbacks(document);
 }
 
 if (typeof document !== 'undefined') {

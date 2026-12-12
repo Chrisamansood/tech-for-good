@@ -22,12 +22,17 @@ const previews = {
   'save-tokens-save-water': { heading: 'Less repetition. Less waste.', label: 'Skill preview', text: 'Clarify the ask. Trim the context. Reuse what matters.', footer: 'Save Tokens, Save Water' },
   'chris-ai-productivity-pack': { heading: 'Better questions. Clearer work.', label: 'Skill collection', text: 'Clarify · Challenge · Write · Hand over', footer: '10 skills for everyday AI work' },
   'agent-safety-self-check': { heading: 'Pause. Check. Then act.', label: 'Coming soon', text: 'Permissions · Human review · Action record', footer: 'Agent Safety Self-Check' },
+  'ai-organization': { image: './assets/previews/ai-organization.jpg', alt: 'Chris AI Labs org chart showing digital employees grouped into departments', heading: 'Give each agent a role.', label: 'My organisation', footer: 'Teams · Departments · Human responsibility' },
+  'b2a-agent-to-cash': { image: './assets/previews/b2a-agent-to-cash.png', alt: 'B2A Agent-to-Cash prototype showing a fictional agent purchase and its charging record', heading: 'When the buyer is an agent.', label: 'Prototype preview', footer: 'Identity · Permissions · Charging · Settlement' },
+  'agent-passport-and-visa': { image: './assets/previews/agent-passport.png', alt: 'Agent passport and department visa illustration from my blog banner', heading: 'My agents get a passport and a visa.', label: 'Article', footer: 'Chrisaman Sood · Essays & ideas' },
+  'human-ai-collaboration': { image: './assets/previews/human-ai-collaboration.png', alt: 'Human and AI collaboration illustration asking who judges the work', heading: 'Human + AI is the future.', label: 'Article', footer: 'Chrisaman Sood · Essays & ideas' },
+  'ai-agents-org-chart': { image: './assets/previews/digital-employees.png', alt: 'My digital employees and their organisation chart', heading: 'Do AI agents belong in the org chart?', label: 'Article', footer: 'Chrisaman Sood · Essays & ideas' },
 };
 
 export function getResourceType(project) {
   if (project.type === 'agent') return 'agent';
   if (project.category === 'Writing') return 'writing';
-  if (['time-travel', 'saarthi'].includes(project.id)) return 'plugin';
+  if (project.type === 'plugin' || ['time-travel', 'saarthi'].includes(project.id)) return 'plugin';
   if (['save-tokens-save-water', 'chris-ai-productivity-pack'].includes(project.id)) return 'skill';
   return 'project';
 }

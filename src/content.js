@@ -452,6 +452,78 @@ export const projects = [
     ctaLabel: 'Open Gita Tutor',
     url: 'https://chatgpt.com/g/g-TMBlSRblS-krishna-ai-the-eternal-companion-and-gita-tutor',
   },
+  {
+    id: 'ai-organization',
+    order: 3,
+    category: 'Open Tools',
+    type: 'plugin',
+    title: 'My AI Organization',
+    subtitle: 'Digital employees. Clear roles. Human responsibility.',
+    description: 'I organise AI agents into teams and departments, with a human responsible for the final call.',
+    status: 'Open source',
+    platform: 'Claude Code plugin',
+    metric: '',
+    ctaLabel: 'Explore the organisation ↗',
+    url: 'https://chrisamansood.github.io/Chris-ai-organization/',
+  },
+  {
+    id: 'b2a-agent-to-cash',
+    order: 3,
+    category: 'Telecom AI',
+    type: 'project',
+    title: 'B2A: Agent-to-Cash',
+    subtitle: 'What happens when the buyer is an AI agent?',
+    description: 'I built a prototype to explore agent permissions, charging, billing and settlement. The actors and figures are illustrative.',
+    status: 'Prototype',
+    platform: 'Web',
+    metric: '',
+    ctaLabel: 'Try the prototype ↗',
+    url: 'https://chrisamansood.github.io/concepts/b2a-agent-to-cash/',
+  },
+  {
+    id: 'agent-passport-and-visa',
+    order: 16,
+    category: 'Writing',
+    additionalCategories: ['Responsible AI'],
+    type: 'thought-leadership',
+    title: 'My agents get a passport and a visa',
+    subtitle: 'Identity is only the starting point.',
+    description: 'Who is the agent, who is responsible, and what is it allowed to do?',
+    status: 'Published',
+    platform: 'Medium',
+    metric: '',
+    ctaLabel: 'Read the article ↗',
+    url: 'https://chrisamansood.medium.com/i-dont-give-my-ai-agents-keys-i-give-them-a-passport-and-a-visa-797f902fb661',
+  },
+  {
+    id: 'human-ai-collaboration',
+    order: 17,
+    category: 'Writing',
+    type: 'thought-leadership',
+    title: 'Human + AI is the future',
+    subtitle: 'Why I don’t buy the replacement story.',
+    description: 'My argument for a future where people and AI work together.',
+    status: 'Published',
+    platform: 'Medium',
+    metric: '',
+    ctaLabel: 'Read the article ↗',
+    url: 'https://chrisamansood.medium.com/human-ai-collaboration-is-the-future-79ecbeea61c2',
+  },
+  {
+    id: 'ai-agents-org-chart',
+    order: 18,
+    category: 'Writing',
+    additionalCategories: ['Telecom AI'],
+    type: 'thought-leadership',
+    title: 'Do AI agents belong in the org chart?',
+    subtitle: 'Give them a role. Keep a person accountable.',
+    description: 'What changes when agents become part of the team?',
+    status: 'Published',
+    platform: 'Medium',
+    metric: '',
+    ctaLabel: 'Read the article ↗',
+    url: 'https://chrisamansood.medium.com/should-ai-agents-be-in-the-org-chart-f378173fbaec',
+  },
 ];
 
 export function getAllProjects() {
@@ -463,7 +535,7 @@ export function getProjectKind(project) {
     return project.platform === 'Voice GPT' ? 'Voice GPT' : 'Custom GPT';
   }
   if (project.status === 'Prototype' || project.id === 'agent-safety-self-check') return 'Prototype';
-  if (project.id === 'saarthi') return 'Plugin';
+  if (project.id === 'saarthi' || project.type === 'plugin') return 'Plugin';
   if (project.category === 'Open Tools' || project.id === 'save-tokens-save-water') return 'Skill';
   if (['framework', 'thought-leadership', 'external-publication'].includes(project.type)) {
     return 'Article';
