@@ -1,0 +1,142 @@
+{
+  "f378173fbaec": [
+    "Should AI agents be in the org chart?",
+    "How should organizations show AI agents on an org chart? Explore shared work channels, named roles and human accountability.",
+    "AI agents org chart|human accountability|AI workforce"
+  ],
+  "881f51da3486": [
+    "Generative AI in telecom",
+    "A 2023 exploration of how generative AI could reshape telecom networks, customer experience and IT operations.",
+    "generative AI telecom|telecom IT|customer experience"
+  ],
+  "14fce4e3b273": [
+    "Trust in generative AI",
+    "A 2024 perspective on trust in generative AI, synthetic reality and the challenge of verifying what people see and hear.",
+    "generative AI trust|synthetic media|AI authenticity"
+  ],
+  "43bdbf12db1a": [
+    "Agentic AI architecture for telcos",
+    "A layered agentic AI architecture for telecom teams, from data and orchestration to APIs, actions and governance.",
+    "agentic AI architecture|telco AI blueprint|AI orchestration"
+  ],
+  "0f36c7af1080": [
+    "AI agents for telecom organizations",
+    "A practical catalogue of telecom AI agents, with workflows and illustrative ROI calculations for operators.",
+    "AI agents for telcos|telecom automation|AI ROI"
+  ],
+  "48bd69c28332": [
+    "ATLAS framework: securing the semantic layer of AI agents",
+    "ATLAS (Agent Trust Layers and Autonomous Security) is a five-layer framework for agent identity, semantic trust boundaries, action scope, audit and containment.",
+    "AI agent security|semantic trust boundary|ATLAS"
+  ],
+  "09d50912f4b4": [
+    "Agentic BSS: the BSS as an operating system for AI agents",
+    "Explore a proposed operating-system model for telecom BSS, with a deterministic charging core and governed AI agents.",
+    "agentic BSS|telecom monetization|charging architecture"
+  ],
+  "7c43df2f1caf": [
+    "Agentic monetization loops in BSS",
+    "The second Agentic BSS paper examines monetization loops, tool contracts and human approval for economically meaningful actions.",
+    "agentic monetization|BSS workflows|human approval"
+  ],
+  "295a5f90052b": [
+    "BSS monetization for 6G",
+    "Explore how telecom business support systems could evolve for 6G services, network slices and machine-driven transactions.",
+    "6G monetization|BSS architecture|network slicing"
+  ],
+  "4109e1e3f516": [
+    "Telecom AI agent playbook",
+    "A playbook for telecom executives choosing where AI agents can improve operations, speed delivery and support revenue.",
+    "telecom AI strategy|AI agent playbook|telecom CXO"
+  ],
+  "11eb32f82fe8": [
+    "Telecom agentic AI ecosystem",
+    "Explore how telecom and IT agents can be built and integrated, including model choices and organizational considerations.",
+    "agentic AI ecosystem|telecom integration|LLM architecture"
+  ],
+  "fd9691ebc0bd": [
+    "CAMARA APIs are dead unless GenAI revives them",
+    "A case for using generative AI to improve telecom API discovery, bundling and monetization through CAMARA.",
+    "CAMARA API|network API monetization|generative AI"
+  ],
+  "fa0914d24044": [
+    "Why agentic AI initiatives fail",
+    "Explore the gap between agentic AI ambitions and implementation, with lessons from telecom discussions at MWC.",
+    "agentic AI implementation|AI deployment risks|enterprise agents"
+  ],
+  "65a8997e2ce2": [
+    "Building an AI-powered organization",
+    "A context-led approach to enterprise AI transformation, including a maturity model for changing how organizations work.",
+    "AI transformation|AI maturity model|AI operating model"
+  ],
+  "60962e49babb": [
+    "Telecom RFPs: how procurement kills innovation",
+    "A critique of telecom RFP cycles and their effect on innovation, with a look at the procurement lifecycle.",
+    "telecom RFP|AI procurement|telecom innovation"
+  ],
+  "57633dafb7e1": [
+    "Rolling out multi-agent systems",
+    "A guide for leaders assessing AI teams and multi-agent systems, including orchestration complexity and rollout risks.",
+    "multi-agent systems|AI teams|agent rollout"
+  ],
+  "9fcea801fb67": [
+    "AI strategy mistakes: how not to build an AI organization",
+    "Common mistakes in building an AI organization, from isolated projects to underestimating cultural change.",
+    "AI strategy|AI organization|AI adoption"
+  ],
+  "384d0e1eda8a": [
+    "Corporate AI slop and the shift to per-token pricing",
+    "A forecast on how AI-generated output could change professional-services pricing and challenge hourly billing.",
+    "AI services pricing|per-token pricing|corporate AI slop"
+  ],
+  "91d0ab20faa3": [
+    "How to reduce AI token use",
+    "Practical ways to reduce avoidable token use through model choice, context management, file selection and chat habits.",
+    "reduce AI tokens|context management|AI efficiency"
+  ],
+  "ca6cc6c6a9eb": [
+    "What is an agentic CRM?",
+    "Five shifts to look for when evaluating an agentic CRM, from record keeping toward goal-directed work and actions.",
+    "agentic CRM|AI sales agents|CRM automation"
+  ],
+  "f8bc4450d17e": [
+    "Field guide for production AI agents",
+    "An introduction to a field guide for engineers and architects designing AI agents for production across industries.",
+    "production AI agents|agent architecture|AI engineering"
+  ],
+  "79ecbeea61c2": [
+    "Human–AI collaboration and the economics of judgment",
+    "Explore the economics of human–AI collaboration and the role of human judgment as agents take on more work.",
+    "human AI collaboration|AI workforce|human judgment"
+  ],
+  "25913544f47b": [
+    "After the agent studio: governing AI agents across platforms",
+    "A working thesis on governing agents across studios and platforms, with a focus on telecom operators.",
+    "AI agent governance|agent studio|telecom AI"
+  ],
+  "13a370f5f7b4": [
+    "B2A and agent-to-cash: billing AI agents as buyers",
+    "Explore how telecom charging experience could inform billing when AI agents become buyers of services.",
+    "B2A billing|agent-to-cash|machine payments"
+  ],
+  "797f902fb661": [
+    "AI agent identity: the passport and visa model",
+    "A passport and visa analogy for AI agent identity, scoped authorization and revocation in an agent workforce.",
+    "AI agent identity|agent authorization|AI governance"
+  ],
+  "4734a3a183c4": [
+    "6G will be for AI agents: after 4G for humans, 5G for machines",
+    "A forecast connecting mobile network generations to AI agents as potential buyers and users of network services.",
+    "6G AI agents|network services|6G forecast"
+  ],
+  "a7a6a62ed90a": [
+    "The 10 stages of AI",
+    "A proposed ten-stage view of AI evolution, from rule-based systems to speculative future capabilities.",
+    "AI stages|AI evolution|AI predictions"
+  ],
+  "19748f5e3baf": [
+    "2024 technology predictions",
+    "A retrospective reading of 2024 technology predictions through the lens of earlier science-fiction films.",
+    "technology predictions 2024|science fiction|AI forecasts"
+  ]
+}

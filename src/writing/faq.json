@@ -1,0 +1,86 @@
+{
+  "f378173fbaec": [
+    [
+      "Should AI agents appear on an org chart?",
+      "Named agents can appear alongside people on the chart when their work is visible in shared channels and a human owner is accountable."
+    ],
+    [
+      "Who is accountable for an AI agent’s work?",
+      "A named human remains accountable for the agent. Publishing, sending, paying or deleting calls for a person’s approval."
+    ]
+  ],
+  "43bdbf12db1a": [
+    [
+      "What does an agentic AI architecture for a telco include?",
+      "The blueprint connects a data layer, a framework layer, specialized agents and APIs to external systems. Actions connect the stack to operational work."
+    ],
+    [
+      "Why use an orchestration layer?",
+      "The framework coordinates specialized agents and their data feeds so they can communicate and use APIs across the telco stack."
+    ]
+  ],
+  "0f36c7af1080": [
+    [
+      "Where can telecom operators use AI agents?",
+      "Customer care and virtual sales are two examples. The catalogue also covers network optimization, operations and support, with workflow and ROI examples."
+    ]
+  ],
+  "48bd69c28332": [
+    [
+      "What is ATLAS?",
+      "ATLAS (Agent Trust Layers and Autonomous Security) is a proposed five-layer framework for agent identity, semantic trust boundaries, action scope, audit and containment."
+    ],
+    [
+      "What is a semantic trust boundary?",
+      "The semantic trust boundary checks which instructions to trust and which tools or actions an agent may use."
+    ]
+  ],
+  "09d50912f4b4": [
+    [
+      "What does agentic BSS mean?",
+      "An agentic BSS places an operating layer for agents around a deterministic business support core. The core remains responsible for rating, charging and invoicing."
+    ],
+    [
+      "Does the proposal replace the charging engine?",
+      "The proposed charging engine stays deterministic, exact and auditable. Agents propose actions through contracts and approval gates around it."
+    ]
+  ],
+  "7c43df2f1caf": [
+    [
+      "What is a monetization loop in agentic BSS?",
+      "A monetization loop is a recurring cycle of sensing, deciding, acting, governing and measuring. It closes the cycle around commercially meaningful work."
+    ],
+    [
+      "How does this paper relate to the BSS operating-system proposal?",
+      "The first paper maps agents and tool contracts around the deterministic core. The second describes the recurring monetization loops that run on that architecture."
+    ]
+  ],
+  "797f902fb661": [
+    [
+      "Why give an AI agent a passport and a visa?",
+      "A passport establishes who the agent is. A visa specifies where it may act, what it may do and who approved that authority."
+    ],
+    [
+      "How can an agent’s permission be revoked?",
+      "Revoking the passport invalidates its visas and those of agents reporting to it. The gateway rejects their tokens until a human decides what happens next. Audit who issued the passport, which departments hold visas and when they expire, and which agents would be affected by revocation."
+    ]
+  ],
+  "4109e1e3f516": [
+    [
+      "Does every telecom process need an AI agent?",
+      "Some processes need context and an API call. Others need orchestration, retrieval and policy controls. Choose the level of agent capability by the process and its cost-to-impact ratio."
+    ]
+  ],
+  "91d0ab20faa3": [
+    [
+      "How can teams reduce avoidable AI token use?",
+      "Choose a model suited to the task, manage conversation context and trim unnecessary file content before sending it. Long conversations can repeatedly carry earlier messages into the next request."
+    ]
+  ],
+  "25913544f47b": [
+    [
+      "What should govern agents built in different studios?",
+      "A gateway can apply governance across agents built with different kits. The proposed layer controls actions at the edges while allowing the underlying studios to be swapped."
+    ]
+  ]
+}

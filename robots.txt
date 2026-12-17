@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chrisamansood.com/sitemap.xml

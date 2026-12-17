@@ -120,4 +120,9 @@ figcaption { margin-top: 7px; color: #595e57; }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; }
 .prose td,.prose th { border: 1px solid #b6b9b2; padding: .4em; }
 .prose pre { overflow-x: auto; } .prose a { overflow-wrap: anywhere; }
-.prose figcaption { font-family: var(--sans); } 
+.prose figcaption { font-family: var(--sans); }
+.topic-links { display:flex; flex-wrap:wrap; gap:10px; margin: 18px 0; }
+.topic-links a { border:1px solid var(--rule); border-radius:20px; padding:7px 13px; font-size:14px; }
+.editorial,.related { border-top:1px solid #b6b9b2; margin-top:2em; padding-top:1em; }
+.editorial .kicker { color:#77445b; font-family:var(--mono); font-size:11px; }
+.author-portrait { width:110px; height:110px; border-radius:50%; object-fit:cover; margin:12px 0; }

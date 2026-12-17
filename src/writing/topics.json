@@ -1,0 +1,26 @@
+[
+  {
+    "name": "AI at work",
+    "slug": "ai-at-work",
+    "description": "Explore enterprise AI transformation, human–agent collaboration, agent architecture and the practical choices behind AI adoption.",
+    "intro": "AI at work covers how organizations use agents in teams, how leaders choose processes for automation and how people remain accountable for decisions. The org-chart piece is a starting point for the human side. It describes a named agent working in the open with someone accountable for its work. The AI-powered organization article turns to business context, data protection and a maturity model for changing how teams operate. For engineering readers, the production field guide separates the agent stack from the work of getting agents into production. It names protocols, the harness, data, trust and cost among the areas to examine. The multi-agent rollout piece considers why controlled demonstrations can stumble in real use. The strategy mistakes article looks at isolated projects, data readiness and cultural change. Read across these pieces to connect the design of an agent with the work and decisions around it. The examples cover both organizational choices and the engineering of agent systems."
+  },
+  {
+    "name": "Telecom AI",
+    "slug": "telecom-ai",
+    "description": "Explore telecom AI architecture, AI agents for operators, business support systems, network APIs and monetization.",
+    "intro": "Telecom AI here covers the design of agents for operators, the systems they connect to and the ways network services might be monetized. Start with the telco blueprint for the data layer, framework, agents, APIs and actions. The telecom agent catalogue gives examples in customer care, sales, network operations and support. The CXO playbook asks which type of agent fits a process and what the cost-to-impact ratio might be. Business support systems, or BSS, are the focus of the operating-system proposal and its companion on monetization loops. Those papers distinguish a deterministic charging core from agents proposing actions through tool contracts and approval. The 6G pieces explore a future in which machines could request connectivity or compute and negotiate prices. The CAMARA piece considers documentation, bundling and conversational discovery for network APIs. These are dated proposals and examples to compare with an operator’s own architecture and priorities. The articles move from agent use cases to the systems that govern transactions."
+  },
+  {
+    "name": "AI security",
+    "slug": "ai-security",
+    "description": "Explore AI agent identity, authorization, semantic trust boundaries and accountable actions.",
+    "intro": "AI security in this collection focuses on the identity of an agent, the authority it receives and the controls around its actions. Start with the passport and visa article for the distinction between who an agent is and where it may act. Its revocation example describes withdrawing a passport and the visas attached to it, including those of reporting agents. The piece also asks who issued the passport, which departments hold visas and when they expire, and which agents would be affected by revocation. The ATLAS article approaches the problem through the semantic layer, where an agent decides which instructions and tools to trust. Its five layers cover identity and behavioral fingerprints, trust-boundary enforcement, least-authority actions, audit and observability, and secure communication and containment. ATLAS is the author’s proposed framework. Read the two pieces together to examine identity, authorization and the evidence needed to govern agent actions. The examples distinguish proving identity from granting specific permission."
+  },
+  {
+    "name": "Predictions",
+    "slug": "predictions",
+    "description": "Read dated perspectives on AI evolution, trust and future networks. Each piece retains its original publication date.",
+    "intro": "The predictions collection brings together dated views of AI evolution, trust and future networks. Start with the question that interests you and check the original publication date before assessing the claim. The ten-stage piece uses science-fiction parallels to describe a progression from rule-based AI through reasoning and imagined forms of superintelligence. Its later stages are speculative. The 2024 technology piece compares ideas from films with developments in generative AI, connectivity, model compression and multimodal computing. The trust article considers how realistic video and cloned voices challenge confidence in what people see and hear. The 4G, 5G and 6G piece proposes that future network services could be requested and bought by AI agents. Each forecast reflects the perspective of its publication date. Read the original wording and its horizon before drawing conclusions about whether events have borne it out. A proposed stage or future network use case remains a proposal until evidence supports it."
+  }
+]
