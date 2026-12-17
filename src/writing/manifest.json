@@ -1,0 +1,254 @@
+[
+  {
+    "id": "f378173fbaec",
+    "title": "Should AI Agents be in the Org Chart ?",
+    "date": "2026-08-27",
+    "url": "https://medium.com/@chrisamansood/should-ai-agents-be-in-the-org-chart-f378173fbaec",
+    "slug": "should-ai-agents-be-in-the-org-chart",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "881f51da3486",
+    "title": "A Generative AI-driven Telecom and IT",
+    "date": "2023-06-09",
+    "url": "https://medium.com/@chrisamansood/ai-driven-telecom-the-next-decades-game-changer-for-connectivity-and-customer-experience-881f51da3486",
+    "slug": "a-generative-ai-driven-telecom-and-it",
+    "topic": "Telecom AI",
+    "format": "Article"
+  },
+  {
+    "id": "14fce4e3b273",
+    "title": "Trust in the Age of Generative AI",
+    "date": "2024-03-05",
+    "url": "https://medium.com/@chrisamansood/trust-in-the-age-of-generative-ai-14fce4e3b273",
+    "slug": "trust-in-the-age-of-generative-ai",
+    "topic": "Predictions",
+    "format": "Article"
+  },
+  {
+    "id": "43bdbf12db1a",
+    "title": "Agentic AI — Blueprint Architecture for Telcos",
+    "date": "2025-07-01",
+    "url": "https://medium.com/@chrisamansood/agentic-ai-blueprint-architecture-for-telcos-43bdbf12db1a",
+    "slug": "agentic-ai-blueprint-architecture-for-telcos",
+    "topic": "Telecom AI",
+    "format": "Whitepaper"
+  },
+  {
+    "id": "0f36c7af1080",
+    "title": "Top AI Agents for a Telecom Organization",
+    "date": "2024-09-21",
+    "url": "https://medium.com/@chrisamansood/top-ai-agents-for-a-telecom-organization-0f36c7af1080",
+    "slug": "top-ai-agents-for-a-telecom-organization",
+    "topic": "Telecom AI",
+    "format": "Whitepaper"
+  },
+  {
+    "id": "48bd69c28332",
+    "title": "We are Securing the Wrong AI Layer",
+    "date": "2026-02-11",
+    "url": "https://medium.com/@chrisamansood/we-are-securing-the-wrong-ai-layer-48bd69c28332",
+    "slug": "we-are-securing-the-wrong-ai-layer",
+    "topic": "AI security",
+    "format": "Whitepaper"
+  },
+  {
+    "id": "09d50912f4b4",
+    "title": "The BSS Is Becoming an Operating System for AI Agents",
+    "date": "2026-07-20",
+    "url": "https://medium.com/@chrisamansood/the-agentic-os-for-bss-09d50912f4b4",
+    "slug": "the-bss-is-becoming-an-operating-system-for-ai-agents",
+    "topic": "Telecom AI",
+    "format": "Whitepaper"
+  },
+  {
+    "id": "7c43df2f1caf",
+    "title": "Agentic Monetization Loops in BSS",
+    "date": "2026-07-23",
+    "url": "https://medium.com/@chrisamansood/prds-are-dead-7c43df2f1caf",
+    "slug": "agentic-monetization-loops-in-bss",
+    "topic": "Telecom AI",
+    "format": "Whitepaper"
+  },
+  {
+    "id": "295a5f90052b",
+    "title": "How BSS and Monetization Systems Must Change for 6G",
+    "date": "2025-09-22",
+    "url": "https://medium.com/@chrisamansood/how-bss-and-monetization-systems-must-change-for-6g-295a5f90052b",
+    "slug": "how-bss-and-monetization-systems-must-change-for-6g",
+    "topic": "Telecom AI",
+    "format": "Whitepaper"
+  },
+  {
+    "id": "4109e1e3f516",
+    "title": "The AI Agent Playbook for Telecom CXOs",
+    "date": "2025-08-14",
+    "url": "https://medium.com/@chrisamansood/the-ai-agent-playbook-for-telecom-cxos-4109e1e3f516",
+    "slug": "the-ai-agent-playbook-for-telecom-cxos",
+    "topic": "Telecom AI",
+    "format": "Article"
+  },
+  {
+    "id": "11eb32f82fe8",
+    "title": "Building an Agentic AI Ecosystem for Telecom and IT",
+    "date": "2024-09-24",
+    "url": "https://medium.com/@chrisamansood/building-a-super-ai-ecosystem-for-telecom-11eb32f82fe8",
+    "slug": "building-an-agentic-ai-ecosystem-for-telecom-and-it",
+    "topic": "Telecom AI",
+    "format": "Article"
+  },
+  {
+    "id": "fd9691ebc0bd",
+    "title": "CAMARA API is Dead; Unless GenAI Gives It a New Life",
+    "date": "2025-03-16",
+    "url": "https://medium.com/@chrisamansood/camara-api-is-dead-unless-genai-gives-it-a-new-life-fd9691ebc0bd",
+    "slug": "camara-api-is-dead-unless-genai-gives-it-a-new-life",
+    "topic": "Telecom AI",
+    "format": "Article"
+  },
+  {
+    "id": "fa0914d24044",
+    "title": "Why Most Agentic AI initiatives are going to Fail",
+    "date": "2025-03-31",
+    "url": "https://medium.com/@chrisamansood/why-most-agentic-ai-initiatives-are-going-to-fail-fa0914d24044",
+    "slug": "why-most-agentic-ai-initiatives-are-going-to-fail",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "65a8997e2ce2",
+    "title": "What It Takes to Build an AI-Powered Organization",
+    "date": "2025-04-21",
+    "url": "https://medium.com/@chrisamansood/what-it-takes-to-build-an-ai-powered-organization-65a8997e2ce2",
+    "slug": "what-it-takes-to-build-an-ai-powered-organization",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "60962e49babb",
+    "title": "RFP — Really Futile Process: Telecom’s Favorite Way to Kill Innovation Before It’s Born",
+    "date": "2025-05-22",
+    "url": "https://medium.com/@chrisamansood/rfp-really-futile-process-telecoms-favorite-way-to-kill-innovation-before-it-s-born-60962e49babb",
+    "slug": "rfp-really-futile-process-telecom-s-favorite-way-to-kill-innovation-before-it-s-born",
+    "topic": "Telecom AI",
+    "format": "Article"
+  },
+  {
+    "id": "57633dafb7e1",
+    "title": "What leaders need to know before rolling out “AI teams and Multi Agent Systems”",
+    "date": "2025-08-01",
+    "url": "https://medium.com/@chrisamansood/what-leaders-need-to-know-before-rolling-out-ai-teams-and-multi-agent-systems-57633dafb7e1",
+    "slug": "what-leaders-need-to-know-before-rolling-out-ai-teams-and-multi-agent-systems",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "9fcea801fb67",
+    "title": "AI Strategy Mistakes and How Not to Build an AI Organization",
+    "date": "2025-08-20",
+    "url": "https://medium.com/@chrisamansood/ai-strategy-mistakes-and-how-not-to-build-an-ai-organization-9fcea801fb67",
+    "slug": "ai-strategy-mistakes-and-how-not-to-build-an-ai-organization",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "384d0e1eda8a",
+    "title": "Corporate AI Slop Will Force Clients to Pay Per Token, Not Per Man-Hour",
+    "date": "2026-03-30",
+    "url": "https://medium.com/@chrisamansood/corporate-ai-slop-will-force-clients-to-pay-per-token-not-per-man-hour-384d0e1eda8a",
+    "slug": "corporate-ai-slop-will-force-clients-to-pay-per-token-not-per-man-hour",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "91d0ab20faa3",
+    "title": "How to Save AI Tokens — and the Planet",
+    "date": "2026-05-24",
+    "url": "https://medium.com/@chrisamansood/how-to-save-ai-tokens-and-the-planet-91d0ab20faa3",
+    "slug": "how-to-save-ai-tokens-and-the-planet",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "ca6cc6c6a9eb",
+    "title": "What an Agentic CRM Actually Is (And How to Spot the Real Thing)",
+    "date": "2026-06-01",
+    "url": "https://medium.com/@chrisamansood/what-an-agentic-crm-actually-is-and-how-to-spot-the-real-thing-ca6cc6c6a9eb",
+    "slug": "what-an-agentic-crm-actually-is-and-how-to-spot-the-real-thing",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "f8bc4450d17e",
+    "title": "My Field Guide for Agents in Production",
+    "date": "2026-07-29",
+    "url": "https://medium.com/@chrisamansood/prds-are-dead-f8bc4450d17e",
+    "slug": "my-field-guide-for-agents-in-production",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "79ecbeea61c2",
+    "title": "Human AI Collaboration is the only future",
+    "date": "2026-08-19",
+    "url": "https://medium.com/@chrisamansood/human-ai-collaboration-is-the-future-79ecbeea61c2",
+    "slug": "human-ai-collaboration-is-the-only-future",
+    "topic": "AI at work",
+    "format": "Article"
+  },
+  {
+    "id": "25913544f47b",
+    "title": "Everyone has an agent studio now, What comes next?",
+    "date": "2026-10-05",
+    "url": "https://medium.com/@chrisamansood/everyone-has-an-agent-studio-now-what-comes-next-25913544f47b",
+    "slug": "everyone-has-an-agent-studio-now-what-comes-next",
+    "topic": "Telecom AI",
+    "format": "Article"
+  },
+  {
+    "id": "13a370f5f7b4",
+    "title": "B2A — Agent-to-Cash: Billing the Buyer Who Isn’t Human",
+    "date": "2026-11-24",
+    "url": "https://medium.com/@chrisamansood/b2a-agent-to-cash-billing-the-buyer-who-isnt-human-13a370f5f7b4",
+    "slug": "b2a-agent-to-cash-billing-the-buyer-who-isn-t-human",
+    "topic": "Telecom AI",
+    "format": "Article"
+  },
+  {
+    "id": "797f902fb661",
+    "title": "I don’t give my AI agents keys. I give them a passport and a visa",
+    "date": "2026-12-08",
+    "url": "https://medium.com/@chrisamansood/i-dont-give-my-ai-agents-keys-i-give-them-a-passport-and-a-visa-797f902fb661",
+    "slug": "i-don-t-give-my-ai-agents-keys-i-give-them-a-passport-and-a-visa",
+    "topic": "AI security",
+    "format": "Article"
+  },
+  {
+    "id": "4734a3a183c4",
+    "title": "4G was for humans, 5G was for machines, 6G will be for AI agents",
+    "date": "2025-07-25",
+    "url": "https://medium.com/@chrisamansood/4g-was-for-humans-5g-was-for-machines-6g-will-be-for-ai-agents-4734a3a183c4",
+    "slug": "4g-was-for-humans-5g-was-for-machines-6g-will-be-for-ai-agents",
+    "topic": "Predictions",
+    "format": "Article"
+  },
+  {
+    "id": "a7a6a62ed90a",
+    "title": "The 10 Stages of AI",
+    "date": "2024-05-28",
+    "url": "https://medium.com/@chrisamansood/the-10-stages-of-ai-a7a6a62ed90a",
+    "slug": "the-10-stages-of-ai",
+    "topic": "Predictions",
+    "format": "Article"
+  },
+  {
+    "id": "19748f5e3baf",
+    "title": "2024’s Tech Predictions: How Past Movies Anticipated the Future",
+    "date": "2024-01-01",
+    "url": "https://medium.com/@chrisamansood/2024s-tech-landscape-how-past-movies-anticipated-the-future-19748f5e3baf",
+    "slug": "2024-s-tech-predictions-how-past-movies-anticipated-the-future",
+    "topic": "Predictions",
+    "format": "Article"
+  }
+]
