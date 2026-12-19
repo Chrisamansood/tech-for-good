@@ -97,6 +97,7 @@ ${author.publishedIn.length ? `<section><h2>Also published in</h2><ul>${author.p
   for (const x of items) {
     const folder = resolve(output, x.slug);
     await mkdir(folder, { recursive: true });
+    const pageEdition = x.edition || edition;
     const meta = seo[x.id];
     if (!meta) throw new Error('Missing SEO metadata for ' + x.id);
     const body = await readFile(resolve(source, x.slug + '.html'), 'utf8');
@@ -129,7 +130,7 @@ ${author.publishedIn.length ? `<section><h2>Also published in</h2><ul>${author.p
     const content = `<main id="main"><article><header class="article-head wrap">
 <a class="back" href="/writing/">← All writing</a><p class="kicker"><i></i> ${x.format} · ${esc(x.topic)}</p>
 <h1>${esc(x.title)}</h1><div class="byline"><img src="/assets/chrisaman-sood.jpg" alt="" width="42" height="42"><div><a href="${authorPath}">Chrisaman Sood</a>
-<p>Originally published on <a href="${esc(x.url)}">Medium</a> on <time datetime="${x.date}">${date(x.date)}</time>. Republished here on <time datetime="${edition}">${date(edition)}</time>.</p></div></div></header>
+<p>Originally published on <a href="${esc(x.url)}">Medium</a> on <time datetime="${x.date}">${date(x.date)}</time>. Republished here on <time datetime="${pageEdition}">${date(pageEdition)}</time>.</p></div></div></header>
 <div class="paper"><div class="wrap reading-grid"><aside><nav aria-label="In this piece"><p class="kicker">In this piece</p>${nav || '<a href="#text">Read the text</a>'}</nav></aside>
 <div class="prose" id="text">${short}${anchored}${x.id === '48bd69c28332' ? '<section class="editorial"><p>ATLAS here means Agent Trust Layers and Autonomous Security, the author’s framework. It is unrelated to MITRE ATLAS.</p></section>' : ''}${faqSection}${relatedSection}<p><a href="${esc(x.url)}">View the original on Medium ↗</a></p><p><a href="/writing/">← All writing</a></p></div></div></div></article></main>`;
     const description = meta[1];
@@ -137,19 +138,19 @@ ${author.publishedIn.length ? `<section><h2>Also published in</h2><ul>${author.p
     const image = firstImage ? new URL(firstImage[1], base).href : base + '/assets/chrisaman-sood.jpg';
     const data = { '@context':'https://schema.org', '@type': x.format === 'Article' ? 'BlogPosting' : 'Article',
       headline:x.title, description, author:{'@type':'Person','@id':person['@id'],name:author.name,url:base+authorPath},
-      datePublished:x.date, dateModified:edition, mainEntityOfPage:base+path, url:base+path,
+      datePublished:x.date, dateModified:pageEdition, mainEntityOfPage:base+path, url:base+path,
       image, isBasedOn:x.url, citation:x.url };
     await writeFile(resolve(folder,'index.html'), shell(meta[0], description, path, content, data, {image, published:x.date, extra:[breadcrumb([['Home','/'],['Writing','/writing/'],[x.topic,topicPath(x.topic)],[x.title,path]])]}));
   }
   const newest = items[0].date;
   const urls = [['/',newest], ['/writing/',newest], [authorPath,newest],
     ...topicData.filter(t=>items.filter(x=>x.topic===t.name).length>=5).map(t=>[topicPath(t.name),items.find(x=>x.topic===t.name).date]),
-    ...items.map(x=>['/writing/'+x.slug+'/',edition])];
+    ...items.map(x=>['/writing/'+x.slug+'/',x.edition || edition])];
   await writeFile(resolve(root,'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(([path,modified])=>`  <url><loc>${base}${path}</loc><lastmod>${modified}</lastmod></url>`).join('\n') + '\n</urlset>\n');
   await writeFile(resolve(root,'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://chrisamansood.com/sitemap.xml\n');
   const atomDate = d => d + 'T00:00:00Z';
-  const entries = items.map(x=>`<entry><title>${esc(x.title)}</title><id>${base}/writing/${x.slug}/</id><link href="${base}/writing/${x.slug}/"/><published>${atomDate(x.date)}</published><updated>${atomDate(edition)}</updated><summary>${esc(summaries[x.id])}</summary></entry>`).join('\n');
-  await writeFile(resolve(root,'feed.xml'), `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>Chrisaman Sood writing</title><id>${base}/writing/</id><link href="${base}/writing/"/><link rel="self" href="${base}/feed.xml"/><updated>${atomDate(edition)}</updated><author><name>${esc(author.name)}</name><uri>${base}${authorPath}</uri></author>\n${entries}\n</feed>\n`);
+  const entries = items.map(x=>`<entry><title>${esc(x.title)}</title><id>${base}/writing/${x.slug}/</id><link href="${base}/writing/${x.slug}/"/><published>${atomDate(x.date)}</published><updated>${atomDate(x.edition || edition)}</updated><summary>${esc(summaries[x.id])}</summary></entry>`).join('\n');
+  await writeFile(resolve(root,'feed.xml'), `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>Chrisaman Sood writing</title><id>${base}/writing/</id><link href="${base}/writing/"/><link rel="self" href="${base}/feed.xml"/><updated>${atomDate(items.reduce((latest,x)=> x.edition && x.edition > latest ? x.edition : latest, edition))}</updated><author><name>${esc(author.name)}</name><uri>${base}${authorPath}</uri></author>\n${entries}\n</feed>\n`);
   const homePath = resolve(root, 'index.html');
   const home = await readFile(homePath, 'utf8');
   const homeData = {'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':base+'/#website',url:base+'/',name:'Tech for Good',publisher:{'@id':person['@id']}},person]};

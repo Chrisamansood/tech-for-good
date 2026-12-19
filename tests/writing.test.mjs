@@ -6,7 +6,7 @@ test('writing archive and readers preserve dates, originals and canonical URLs',
   const items = JSON.parse(await read('src/writing/manifest.json'));
   const archive = await read('writing/index.html');
   const sitemap = await read('sitemap.xml');
-  assert.equal(items.length, 28);
+  assert.equal(items.length, 30);
   assert.equal(new Set(items.map(x => x.slug)).size, items.length);
   const sorted = [...items].sort((a,b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
   assert.deepEqual([...archive.matchAll(/<li data-topic="[^"]+"><a href="\/writing\/([^/]+)\//g)].map(m=>m[1]), sorted.map(x=>x.slug));

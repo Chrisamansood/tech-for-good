@@ -22,7 +22,8 @@ test('local images and crawl files', async () => {
   for (const item of items) assert.ok(!(await read('writing/' + item.slug + '/index.html')).includes('cdn-images-1.medium.com'));
   const sitemap = await read('sitemap.xml');
   for (const block of sitemap.matchAll(/<url>(.*?)<\/url>/gs)) assert.match(block[1], /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
-  for (const slug of ['ai-security','predictions']) assert.ok(!sitemap.includes('/writing/topics/' + slug + '/'));
+  for (const slug of ['ai-security']) assert.ok(!sitemap.includes('/writing/topics/' + slug + '/'));
+  assert.ok(sitemap.includes('/writing/topics/predictions/'));
   assert.match(await read('robots.txt'), /Sitemap: https:\/\/chrisamansood.com\/sitemap.xml/);
   assert.equal((await read('feed.xml')).match(/<entry>/g).length, items.length);
 });
