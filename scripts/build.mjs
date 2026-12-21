@@ -56,7 +56,7 @@ function renderVideo(video) {
     <div class="preview-cover" aria-hidden="true"><span class="preview-label">Video</span><p class="preview-heading">${title}</p><span class="preview-footer">Watch on YouTube</span></div>
     <img class="preview-image" src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/hqdefault.jpg" alt="YouTube thumbnail for ${title}" width="480" height="360" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
   </a>
-  <div class="card-meta"><span class="card-type">Video</span> · <strong>${escapeHtml(video.duration)}</strong></div>
+  <div class="card-meta"><span class="card-type">Video</span>${video.duration ? ` · <strong>${escapeHtml(video.duration)}</strong>` : ''}</div>
   <h3>${title}</h3><p class="subtitle">${escapeHtml(video.subtitle)}</p><p class="description">${escapeHtml(video.description)}</p>
   <div class="card-bottom"><a class="card-link" href="${url}" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
 </article>`;

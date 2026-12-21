@@ -33,6 +33,27 @@ export const videos = [
     subtitle: 'From customer care to network operations',
     description: 'Exploring where agents fit across telecom.',
   },
+
+  {
+    id: '9k5RThjNWNQ',
+    duration: '1:29',
+    title: 'Voice Agent AI for Telecom',
+    subtitle: 'Conversational automation',
+    description: 'Chrisaman Sood explores voice agents for telecom.',
+  },
+  {
+    id: 'Nd1C1QIAKT4',
+    duration: '0:34',
+    title: 'Chrisaman Sood Breaks Down Agentic AI for Telecom',
+    subtitle: 'Agentic AI in telecom',
+    description: 'A short explanation of agentic AI for the telecom world.',
+  },
+  {
+    id: 'iFR6qH2zoZ0',
+    title: 'What Happens When You Add Agentic AI to BSS?',
+    subtitle: 'AI and business support systems',
+    description: 'Chrisaman Sood discusses adding agentic AI to BSS.',
+  },
 ];
 
 export function resolveSelection(ids, items) {
